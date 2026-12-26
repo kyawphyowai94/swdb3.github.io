@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Three Types of Variables</h1>
+     <script>
+        // Global Variables
+        var name = "Kyaw Phyo Wai";
+        console.log(name);
+        document.write(name);
+        var name = "Ko Phyo";
+        console.log(name);
+
+        // Block Scope Variables
+        let fatherName = "Maung Win";
+        console.log(fatherName);
+        fatherName = "U Maung Win";
+        console.log(fatherName);
+
+        var num = 1;
+        if(num){
+            var num1 = 2;
+            let num2 = 3;
+            console.log(num2);
+        }
+        console.log(num1);
+
+        // Const Variables
+        const motherName = "Daw Than Nwet";
+        console.log(motherName);
+     </script>
+</body>
+</html>
